@@ -1,4 +1,8 @@
-# Réalité Augmentée sur Smartphone — AR Laser Dodge
+# Réalité Augmentée sur Smartphone
+
+## Lien du github
+
+https://github.com/AntoineMamou/TP_AR
 
 ## Concept du Jeu (Scénario Final)
 
@@ -25,10 +29,10 @@ Pour esquiver les lasers, le joueur utilise une image physique (marqueur imprim�
 - **CharacterMovement.cs** : Le personnage suit activement le marqueur via Tag
 - **Mouvement** : S'orienter et se déplacer vers le marqueur en temps réel
 
-### Partie 5 — Scénario de Gameplay (Extensions)
+### Partie 5 — Scénario de Gameplay
 
-- **LaserManager.cs** : Générer procéduralement des lasers jaunes sur les bords du plateau
-- **Collision** : Utiliser BoxCollider (mode Is Trigger) et OnTriggerEnter pour la logique Game Over
+- **LaserManager.cs** : Générer procéduralement des lasers jaunes qui parcourt le plateau d'un bord à l'autre. 
+- **Collision** : Utiliser BoxCollider (mode Is Trigger) et OnTriggerEnter pour gérer les collisions entre le personnage et les lasers.
 
 
 ## Architecture des Scripts
